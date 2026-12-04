@@ -28,8 +28,6 @@ import {
     );
     console.log('favoriteRecipe from custom',favoriteRecipe);
     
-    const isFavourite = favoriteRecipe.includes(recipe.idCategory); // Adjust this according to your recipe structure
-  
     if (!recipe) {
       return (
         <View style={styles.container}>
@@ -38,6 +36,18 @@ import {
       );
     }
   
+    const isFavourite = favoriteRecipe.some(
+      (fav) => fav.idFood === recipe.idFood
+    );
+
+    const toLines = (text) =>
+      (text || "")
+        .split("\n")
+        .map((line) => line.trim())
+        .filter(Boolean);
+    const ingredientLines = toLines(recipe.ingredients);
+    const instructionLines = toLines(recipe.instructions);
+
     const handleToggleFavorite = () => {
       dispatch(toggleFavorite(recipe)); // Adjust the action to handle recipe
     };
@@ -50,9 +60,12 @@ import {
       >
         {/* Recipe Image */}
         <View style={styles.imageContainer} testID="imageContainer">
-        {recipe.image && (
-            <Image source={{ uri: recipe.image }} style={styles.recipeImage} />
-          )}
+        {recipe.image ? (
+            <Image
+              source={{ uri: recipe.image }}
+              style={[styles.recipeImage, { height: hp(35) }]}
+            />
+          ) : null}
         </View>
         <View
           style={styles.topButtonsContainer} testID="topButtonsContainer"
@@ -61,13 +74,13 @@ import {
             onPress={() => navigation.goBack()}
             style={styles.backButton}
           >
-            <Text>Back</Text>
+            <Text>GoBack</Text>
           </TouchableOpacity>
           <TouchableOpacity
             onPress={handleToggleFavorite}
             style={styles.favoriteButton}
           >
-            <Text>{isFavourite ? "♥" : "♡"}</Text>
+            <Text>{isFavourite ? "\u2665" : "\u2661"}</Text>
           </TouchableOpacity>
         </View>
   
@@ -78,6 +91,22 @@ import {
     <Text style={styles.sectionTitle}>Content</Text>
     <Text style={styles.contentText}>{recipe.description}</Text>
   </View>
+  {ingredientLines.length > 0 && (
+    <View style={styles.sectionContainer}>
+      <Text style={styles.sectionTitle}>Ingredients</Text>
+      {ingredientLines.map((line, i) => (
+        <Text key={i} style={styles.contentText}>{"\u2022 "}{line}</Text>
+      ))}
+    </View>
+  )}
+  {instructionLines.length > 0 && (
+    <View style={styles.sectionContainer}>
+      <Text style={styles.sectionTitle}>Instructions</Text>
+      {instructionLines.map((line, i) => (
+        <Text key={i} style={styles.contentText}>{`${i + 1}. ${line}`}</Text>
+      ))}
+    </View>
+  )}
         </View>
       </ScrollView>
     );
@@ -143,7 +172,8 @@ import {
       backgroundColor: "white",
     },
     contentText: {
-      fontSize: hp(1.6),
+      fontSize: hp(1.8),
+      lineHeight: hp(2.8),
       color: "#4B5563",
     },
   });

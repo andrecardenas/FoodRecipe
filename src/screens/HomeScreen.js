@@ -694,6 +694,272 @@ export default function HomeScreen() {
         }
       ],
     },
+    {
+      idCategory: "3",
+      idFood: "15",
+      category: "Dessert",
+      recipeName: "Classic Apple Crumble",
+      recipeImage: "https://www.themealdb.com/images/category/dessert.png",
+      recipeCategory: "Dessert",
+      recipeOrigin: "British",
+      cookingDescription: "Baked apples under a buttery oat crumble.",
+      recipeInstructions: "Preheat the oven to 190C/375F.\nPeel, core and slice the apples, toss with cinnamon and half the sugar and spread in a baking dish.\nRub the butter into the flour until it looks like breadcrumbs, then stir in the oats and remaining sugar.\nScatter the crumble over the apples.\nBake for 35-40 minutes until golden and bubbling. Serve warm with custard.",
+      prepTime: "45",
+      servings: "06",
+      calories: "320",
+      difficulty: "Easy",
+      ingredients: [
+        { ingredientName: "Apples", measure: "4 large" },
+        { ingredientName: "Plain Flour", measure: "150g" },
+        { ingredientName: "Butter", measure: "100g" },
+        { ingredientName: "Brown Sugar", measure: "80g" },
+        { ingredientName: "Rolled Oats", measure: "50g" },
+        { ingredientName: "Cinnamon", measure: "1 tsp" }
+      ],
+    },
+    {
+      idCategory: "4",
+      idFood: "16",
+      category: "Lamb",
+      recipeName: "Lamb Kofta Skewers",
+      recipeImage: "https://www.themealdb.com/images/category/lamb.png",
+      recipeCategory: "Lamb",
+      recipeOrigin: "Middle Eastern",
+      cookingDescription: "Spiced minced lamb grilled on skewers.",
+      recipeInstructions: "Mix the lamb, grated onion, garlic, cumin, chopped parsley, salt and pepper.\nDivide into 8 portions and shape around skewers.\nChill for 20 minutes.\nGrill over high heat for 8-10 minutes, turning, until cooked through.\nServe with yogurt and flatbread.",
+      prepTime: "35",
+      servings: "04",
+      calories: "410",
+      difficulty: "Medium",
+      ingredients: [
+        { ingredientName: "Minced Lamb", measure: "500g" },
+        { ingredientName: "Onion", measure: "1 small, grated" },
+        { ingredientName: "Garlic", measure: "2 cloves" },
+        { ingredientName: "Ground Cumin", measure: "1 tsp" },
+        { ingredientName: "Parsley", measure: "1 handful" },
+        { ingredientName: "Greek Yogurt", measure: "150g" }
+      ],
+    },
+    {
+      idCategory: "5",
+      idFood: "17",
+      category: "Miscellaneous",
+      recipeName: "Shakshuka",
+      recipeImage: "https://www.themealdb.com/images/category/miscellaneous.png",
+      recipeCategory: "Miscellaneous",
+      recipeOrigin: "North African",
+      cookingDescription: "Eggs poached in a spiced tomato and pepper sauce.",
+      recipeInstructions: "Soften the sliced onion and pepper in olive oil for 8 minutes.\nAdd garlic, paprika and cumin and cook for 1 minute.\nPour in the tomatoes and simmer for 10 minutes until thick.\nMake 4 wells and crack in the eggs.\nCover and cook for 6-8 minutes until the whites are set. Serve with bread.",
+      prepTime: "30",
+      servings: "02",
+      calories: "280",
+      difficulty: "Easy",
+      ingredients: [
+        { ingredientName: "Eggs", measure: "4" },
+        { ingredientName: "Chopped Tomatoes", measure: "400g can" },
+        { ingredientName: "Red Pepper", measure: "1" },
+        { ingredientName: "Onion", measure: "1" },
+        { ingredientName: "Paprika", measure: "1 tsp" },
+        { ingredientName: "Cumin", measure: "1 tsp" }
+      ],
+    },
+    {
+      idCategory: "6",
+      idFood: "18",
+      category: "Pasta",
+      recipeName: "Spaghetti Carbonara",
+      recipeImage: "https://www.themealdb.com/images/category/pasta.png",
+      recipeCategory: "Pasta",
+      recipeOrigin: "Italian",
+      cookingDescription: "Silky egg, cheese and pancetta pasta.",
+      recipeInstructions: "Cook the spaghetti in salted boiling water until al dente.\nFry the pancetta until crisp.\nWhisk the eggs with the grated parmesan and plenty of black pepper.\nToss the drained pasta with the pancetta off the heat, then stir in the egg mixture with a splash of pasta water until creamy.\nServe immediately.",
+      prepTime: "20",
+      servings: "02",
+      calories: "620",
+      difficulty: "Medium",
+      ingredients: [
+        { ingredientName: "Spaghetti", measure: "200g" },
+        { ingredientName: "Pancetta", measure: "100g" },
+        { ingredientName: "Eggs", measure: "2" },
+        { ingredientName: "Parmesan", measure: "50g" },
+        { ingredientName: "Black Pepper", measure: "to taste" }
+      ],
+    },
+    {
+      idCategory: "7",
+      idFood: "19",
+      category: "Pork",
+      recipeName: "Honey Garlic Pork Chops",
+      recipeImage: "https://www.themealdb.com/images/category/pork.png",
+      recipeCategory: "Pork",
+      recipeOrigin: "American",
+      cookingDescription: "Pan-seared chops in a sticky honey garlic glaze.",
+      recipeInstructions: "Season the chops with salt and pepper.\nSear in a hot pan for 4-5 minutes per side, then set aside.\nMelt the butter, add the garlic and cook for 30 seconds.\nStir in the honey and soy sauce and simmer for 2 minutes.\nReturn the chops, spoon over the glaze and cook for 2 more minutes.",
+      prepTime: "25",
+      servings: "04",
+      calories: "450",
+      difficulty: "Easy",
+      ingredients: [
+        { ingredientName: "Pork Chops", measure: "4" },
+        { ingredientName: "Honey", measure: "3 tbs" },
+        { ingredientName: "Garlic", measure: "4 cloves" },
+        { ingredientName: "Soy Sauce", measure: "2 tbs" },
+        { ingredientName: "Butter", measure: "1 tbs" }
+      ],
+    },
+    {
+      idCategory: "8",
+      idFood: "20",
+      category: "Seafood",
+      recipeName: "Garlic Butter Shrimp",
+      recipeImage: "https://www.themealdb.com/images/category/seafood.png",
+      recipeCategory: "Seafood",
+      recipeOrigin: "Spanish",
+      cookingDescription: "Juicy shrimp in garlic butter with lemon.",
+      recipeInstructions: "Pat the shrimp dry and season.\nMelt the butter in a large pan over medium-high heat.\nAdd the shrimp and cook for 2 minutes per side.\nAdd the minced garlic and cook for 1 minute.\nFinish with lemon juice and parsley.",
+      prepTime: "15",
+      servings: "03",
+      calories: "260",
+      difficulty: "Easy",
+      ingredients: [
+        { ingredientName: "Shrimp", measure: "500g" },
+        { ingredientName: "Butter", measure: "3 tbs" },
+        { ingredientName: "Garlic", measure: "5 cloves" },
+        { ingredientName: "Lemon", measure: "1" },
+        { ingredientName: "Parsley", measure: "2 tbs" }
+      ],
+    },
+    {
+      idCategory: "9",
+      idFood: "21",
+      category: "Side",
+      recipeName: "Crispy Roast Potatoes",
+      recipeImage: "https://www.themealdb.com/images/category/side.png",
+      recipeCategory: "Side",
+      recipeOrigin: "British",
+      cookingDescription: "Fluffy inside, crunchy outside roast potatoes.",
+      recipeInstructions: "Heat the oven to 220C/425F with the oil in a roasting tin.\nPeel and quarter the potatoes and parboil for 8 minutes.\nDrain and shake to rough up the edges.\nTip into the hot oil, add rosemary and salt.\nRoast for 45 minutes, turning once, until golden and crisp.",
+      prepTime: "55",
+      servings: "04",
+      calories: "240",
+      difficulty: "Easy",
+      ingredients: [
+        { ingredientName: "Potatoes", measure: "1kg" },
+        { ingredientName: "Olive Oil", measure: "4 tbs" },
+        { ingredientName: "Rosemary", measure: "2 sprigs" },
+        { ingredientName: "Sea Salt", measure: "1 tsp" }
+      ],
+    },
+    {
+      idCategory: "10",
+      idFood: "22",
+      category: "Starter",
+      recipeName: "Tomato Bruschetta",
+      recipeImage: "https://www.themealdb.com/images/category/starter.png",
+      recipeCategory: "Starter",
+      recipeOrigin: "Italian",
+      cookingDescription: "Toasted bread topped with fresh tomato and basil.",
+      recipeInstructions: "Dice the tomatoes and mix with torn basil, olive oil and salt.\nSlice and toast the baguette.\nRub each toast with the cut garlic clove.\nSpoon the tomato mixture on top and serve straight away.",
+      prepTime: "15",
+      servings: "04",
+      calories: "180",
+      difficulty: "Easy",
+      ingredients: [
+        { ingredientName: "Baguette", measure: "1" },
+        { ingredientName: "Tomatoes", measure: "4 ripe" },
+        { ingredientName: "Basil", measure: "1 handful" },
+        { ingredientName: "Garlic", measure: "1 clove" },
+        { ingredientName: "Olive Oil", measure: "3 tbs" }
+      ],
+    },
+    {
+      idCategory: "11",
+      idFood: "23",
+      category: "Vegan",
+      recipeName: "Chickpea Coconut Curry",
+      recipeImage: "https://www.themealdb.com/images/category/vegan.png",
+      recipeCategory: "Vegan",
+      recipeOrigin: "Indian",
+      cookingDescription: "Creamy plant-based curry with chickpeas and spinach.",
+      recipeInstructions: "Fry the chopped onion until soft.\nStir in the curry paste and cook for 1 minute.\nAdd the drained chickpeas and coconut milk and simmer for 15 minutes.\nStir through the spinach until wilted.\nServe with rice.",
+      prepTime: "30",
+      servings: "04",
+      calories: "390",
+      difficulty: "Easy",
+      ingredients: [
+        { ingredientName: "Chickpeas", measure: "2 cans" },
+        { ingredientName: "Coconut Milk", measure: "400ml" },
+        { ingredientName: "Onion", measure: "1" },
+        { ingredientName: "Curry Paste", measure: "2 tbs" },
+        { ingredientName: "Spinach", measure: "100g" }
+      ],
+    },
+    {
+      idCategory: "12",
+      idFood: "24",
+      category: "Vegetarian",
+      recipeName: "Margherita Pizza",
+      recipeImage: "https://www.themealdb.com/images/category/vegetarian.png",
+      recipeCategory: "Vegetarian",
+      recipeOrigin: "Italian",
+      cookingDescription: "Thin-crust pizza with tomato, mozzarella and basil.",
+      recipeInstructions: "Heat the oven as hot as it goes with a tray inside.\nStretch the dough into a thin round.\nSpread over the sauce and tear over the mozzarella.\nBake for 8-10 minutes until blistered.\nTop with basil and a drizzle of olive oil.",
+      prepTime: "25",
+      servings: "02",
+      calories: "700",
+      difficulty: "Medium",
+      ingredients: [
+        { ingredientName: "Pizza Dough", measure: "1 ball" },
+        { ingredientName: "Tomato Sauce", measure: "100ml" },
+        { ingredientName: "Mozzarella", measure: "125g" },
+        { ingredientName: "Basil", measure: "a few leaves" },
+        { ingredientName: "Olive Oil", measure: "1 tbs" }
+      ],
+    },
+    {
+      idCategory: "13",
+      idFood: "25",
+      category: "Breakfast",
+      recipeName: "Fluffy Pancakes",
+      recipeImage: "https://www.themealdb.com/images/category/breakfast.png",
+      recipeCategory: "Breakfast",
+      recipeOrigin: "American",
+      cookingDescription: "Thick, fluffy American-style pancakes.",
+      recipeInstructions: "Whisk the flour, baking powder, sugar and a pinch of salt.\nBeat in the eggs and milk to a thick batter.\nHeat a lightly oiled pan over medium heat.\nPour in ladlefuls and cook until bubbles appear, then flip.\nServe with maple syrup and berries.",
+      prepTime: "20",
+      servings: "04",
+      calories: "350",
+      difficulty: "Easy",
+      ingredients: [
+        { ingredientName: "Plain Flour", measure: "200g" },
+        { ingredientName: "Milk", measure: "300ml" },
+        { ingredientName: "Eggs", measure: "2" },
+        { ingredientName: "Baking Powder", measure: "2 tsp" },
+        { ingredientName: "Sugar", measure: "1 tbs" }
+      ],
+    },
+    {
+      idCategory: "14",
+      idFood: "26",
+      category: "Goat",
+      recipeName: "Goat Curry",
+      recipeImage: "https://www.themealdb.com/images/category/goat.png",
+      recipeCategory: "Goat",
+      recipeOrigin: "Jamaican",
+      cookingDescription: "Slow-cooked spiced goat curry.",
+      recipeInstructions: "Season the goat with curry powder, salt and thyme and marinate for 1 hour.\nBrown the meat in a heavy pot.\nAdd onion, garlic and scotch bonnet and cook for 5 minutes.\nCover with water and simmer for 2 hours.\nAdd the potatoes and cook for 30 more minutes until tender.",
+      prepTime: "180",
+      servings: "06",
+      calories: "520",
+      difficulty: "Hard",
+      ingredients: [
+        { ingredientName: "Goat Meat", measure: "1kg" },
+        { ingredientName: "Curry Powder", measure: "3 tbs" },
+        { ingredientName: "Onion", measure: "2" },
+        { ingredientName: "Scotch Bonnet", measure: "1" },
+        { ingredientName: "Potatoes", measure: "2" }
+      ],
+    },
   ]);
 
   const handleChangeCategory = (category) => {
@@ -729,12 +995,16 @@ export default function HomeScreen() {
         </View>
 
         <View testID="categoryList">
-       
+          <Categories
+            categories={categories}
+            activeCategory={activeCategory}
+            handleChangeCategory={handleChangeCategory}
+          />
         </View>
 
         <View testID="foodList">
-
-          </View>
+          <FoodItems foods={filteredfoods} categories={categories} />
+        </View>
       </ScrollView>
     </View>
   );
